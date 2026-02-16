@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Send Feedback Modal</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="background"></div>
+
+  <div class="modal">
+    <button class="close-btn">✕</button>
+
+    <div class="icon">🤖</div>
+
+    <h2>Send Feedback</h2>
+    <p class="subtitle">Help us improve your learning experience</p>
+
+    <label>WHAT'S THIS ABOUT?</label>
+    <select>
+      <option>Suggestion 💡</option>
+      <option>Bug Report 🐛</option>
+      <option>Other</option>
+    </select>
+
+    <label>SUBJECT</label>
+    <input type="text" placeholder="Brief summary of the issue..." />
+
+    <label>YOUR MESSAGE</label>
+    <textarea placeholder="Tell us what happened or what you'd like to see..."></textarea>
+
+    <label>SCREENSHOTS (OPTIONAL)</label>
+    <div class="upload-box">
+      <p>Drag & drop or <span>browse</span></p>
+    </div>
+
+    <div class="toggle-row">
+      <label class="switch">
+        <input type="checkbox" checked />
+        <span class="slider"></span>
+      </label>
+      <span>Allow us to follow up via email</span>
+    </div>
+
+    <div class="buttons">
+      <button class="cancel">Cancel</button>
+      <button class="submit">Send Feedback ✈</button>
+    </div>
+  </div>
+
+</body>
+</html>

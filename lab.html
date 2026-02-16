@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Acid-Base Titration - SciVerse Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="lab">
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="lab-title">
+      <span class="dot"></span>
+      Acid-Base Titration <span class="live">LIVE</span>
+      <div class="subtitle">Module 4.2 • Advanced Chemistry</div>
+    </div>
+
+    <div class="session">
+      Session Timer
+      <span>00:45:12</span>
+      <button class="end-btn">End Session</button>
+    </div>
+  </header>
+
+  <!-- Main Area -->
+  <div class="lab-body">
+
+    <!-- Left Tools -->
+    <aside class="tools">
+      <div class="tool"></div>
+      <div class="tool"></div>
+      <div class="tool"></div>
+      <div class="tool"></div>
+      <div class="tool add">+</div>
+    </aside>
+
+    <!-- Center Experiment -->
+    <div class="experiment">
+      <div class="beaker">
+        <div class="liquid"></div>
+      </div>
+    </div>
+
+    <!-- Right Panel -->
+    <aside class="guide">
+
+      <div class="guide-card">
+        <h3>Experiment Guide</h3>
+        <ul>
+          <li class="done">Prepare 50ml of solution</li>
+          <li class="done">Calibrate pH meter</li>
+          <li class="active">Heat solution to 45°C</li>
+          <li>Add titration reagent slowly</li>
+        </ul>
+      </div>
+
+      <div class="controls">
+        <h4>Variable Control</h4>
+
+        <label>Temperature 45°C</label>
+        <input type="range" min="0" max="100" value="45">
+
+        <label>Stir Speed 120 RPM</label>
+        <input type="range" min="0" max="300" value="120">
+
+        <button class="record">Record Data</button>
+      </div>
+
+    </aside>
+
+  </div>
+
+  <!-- Bottom Stats -->
+  <footer class="bottom">
+    <div class="chart-line"></div>
+
+    <div class="stats">
+      <div>
+        <span>Current pH</span>
+        <h2>7.42</h2>
+      </div>
+
+      <div>
+        <span>Reaction Temp</span>
+        <h2>45.2°C</h2>
+      </div>
+
+      <div>
+        <span>Reaction Rate</span>
+        <h2>0.05</h2>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>
